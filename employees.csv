@@ -1,0 +1,21 @@
+employee_id,name,seat_number,zone_id,floor,baseline_comfort_pref,ideal_temp_c
+EMP1001,Aarav Shah,S-201,Z1,2,1,25.5
+EMP1002,Priya Mehta,S-202,Z1,2,2,24.5
+EMP1003,Rohan Patel,S-203,Z1,2,2,24.5
+EMP1004,Ishita Desai,S-204,Z1,2,1,25.5
+EMP1005,Karan Joshi,S-205,Z1,2,2,24.5
+EMP1006,Sneha Trivedi,S-206,Z2,2,4,22.5
+EMP1007,Yash Parekh,S-207,Z2,2,5,21.5
+EMP1008,Neha Bhatt,S-208,Z2,2,4,22.5
+EMP1009,Aditya Rao,S-209,Z2,2,5,21.5
+EMP1010,Meera Iyer,S-210,Z2,2,4,22.5
+EMP1011,Vivaan Nair,S-301,Z3,3,1,25.5
+EMP1012,Ananya Kulkarni,S-302,Z3,3,3,23.5
+EMP1013,Devansh Pillai,S-303,Z3,3,5,21.5
+EMP1014,Riya Chatterjee,S-304,Z3,3,2,24.5
+EMP1015,Arjun Menon,S-305,Z3,3,4,22.5
+EMP1016,Kavya Reddy,S-306,Z4,3,3,23.5
+EMP1017,Siddharth Rao,S-307,Z4,3,3,23.5
+EMP1018,Tanvi Bose,S-308,Z4,3,2,24.5
+EMP1019,Rehan Sheikh,S-309,Z4,3,3,23.5
+EMP1020,Diya Kapoor,S-310,Z4,3,4,22.5

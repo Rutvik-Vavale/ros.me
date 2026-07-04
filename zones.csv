@@ -1,0 +1,7 @@
+zone_id,zone_name,floor,ac_unit_id,zone_type,capacity,baseline_setpoint_c
+Z1,Zone A - North Wing,2,AC-201,open_floor,25,23.5
+Z2,Zone B - South Wing,2,AC-202,open_floor,25,23.5
+Z3,Zone C - East Wing,3,AC-301,open_floor,20,23.5
+Z4,Zone D - West Wing,3,AC-302,open_floor,20,23.5
+Z5,Meeting Room Falcon,2,AC-203,meeting_room,10,23.5
+Z6,Meeting Room Eagle,3,AC-303,meeting_room,8,23.5

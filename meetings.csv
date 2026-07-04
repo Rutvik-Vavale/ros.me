@@ -1,0 +1,4 @@
+meeting_id,room_zone_id,room_name,title,start_time_iso,attendee_ids,expected_count,actual_count,target_temp_c,status
+447a9697,Z5,Meeting Room Falcon,How to win Hackethon ,2026-07-04T23:55:00,EMP1014|EMP1006|EMP1001|EMP1019|EMP1017,5,0,23.9,discarded
+193aef09,Z5,Meeting Room Falcon,How to Win Hackethon ,2026-07-05T02:04:00,EMP1001|EMP1019|EMP1004|EMP1006|EMP1009|EMP1007|EMP1003|EMP1010,8,8,22.8,discarded
+e223696d,Z6,Meeting Room Eagle,How to Impress Judges,2026-07-05T02:06:00,EMP1013|EMP1010|EMP1018|EMP1020|EMP1002,5,5,22.5,discarded

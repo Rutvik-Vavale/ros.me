@@ -1,0 +1,21 @@
+employee_id,name,zone_id,sample_count,learned_ideal_temp_c,slope,confidence
+EMP1001,Aarav Shah,Z1,203,25.6,0.817,high
+EMP1002,Priya Mehta,Z1,202,24.53,0.929,high
+EMP1003,Rohan Patel,Z1,201,24.62,0.772,high
+EMP1004,Ishita Desai,Z1,200,25.69,0.753,high
+EMP1005,Karan Joshi,Z1,200,24.54,0.841,high
+EMP1006,Sneha Trivedi,Z2,201,22.48,0.856,high
+EMP1007,Yash Parekh,Z2,200,19.13,0.382,high
+EMP1008,Neha Bhatt,Z2,200,22.51,0.834,high
+EMP1009,Aditya Rao,Z2,200,18.66,0.351,high
+EMP1010,Meera Iyer,Z2,200,22.39,0.84,high
+EMP1011,Vivaan Nair,Z3,200,25.84,0.738,high
+EMP1012,Ananya Kulkarni,Z3,200,23.57,0.982,high
+EMP1013,Devansh Pillai,Z3,200,18.83,0.358,high
+EMP1014,Riya Chatterjee,Z3,200,24.46,0.977,high
+EMP1015,Arjun Menon,Z3,200,22.38,0.838,high
+EMP1016,Kavya Reddy,Z4,200,23.59,0.973,high
+EMP1017,Siddharth Rao,Z4,200,23.48,0.869,high
+EMP1018,Tanvi Bose,Z4,200,24.47,0.925,high
+EMP1019,Rehan Sheikh,Z4,200,23.47,0.887,high
+EMP1020,Diya Kapoor,Z4,200,22.33,0.769,high
